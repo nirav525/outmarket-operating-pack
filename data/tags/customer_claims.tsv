@@ -1,0 +1,11 @@
+# One row per public customer story (read by hand, one reader; claims are the customer's own, as published by Outmarket).
+# customer	tier	employees	seats	pilot_people	pilot_weeks	rollout_path	hours_per_week	hourly_rate	adoption	quality	task_time	source_slug
+CIA	Top 100	130	70-75	pilot team	NA	pilot team -> 70-75 seats	330	50	NA	NA	loss analysis 1 h -> 6 min	commercial-insurance-associates-case-study
+Houchens (HIG)	Top 100	NA	320 trained	NA	NA	320 trained in one day -> 85% month 1 -> 98%	NA	NA	85% month 1; 98% after on-site week	policy comparison errors 40% -> 17-20%	61 COIs 4-4.5 days -> 3 h	houchens-insurance-group-case-study
+JKJ	independent	NA	NA	10	26	10-person pilot -> commercial lines -> personal lines + benefits	NA	NA	NA	NA	NA	how-johnson-kendall-johnson-uses-outmarket-to-elevate-client-service-and-grow-the-next-generation-of-insurance-leaders
+Virtus	Top 100	NA	NA	12	6	12-person beta -> whole sales and service process	NA	NA	NA	NA	30 min-2 h saved per task; 1 week -> 30 s	how-virtus-insurance-uses-outmarket-ai-to-eliminate-busywork-win-new-business-and-empower-brokers
+Moody	mid-sized	140	NA	side-by-side team test	NA	competing demo -> full rollout (proposals, meeting prep)	NA	NA	NA	NA	proposal 3-4 h -> 30-60 min on 1,000-1,500 a year	how-moody-insurance-agency-uses-outmarket-ai-to-level-the-playing-field-streamline-proposals-and-enhance-client-consulting
+G.R. Little	independent	NA	NA	NA	NA	policy checking moved from account managers to analysts	NA	NA	NA	NA	100-page comparison 1 h+ -> 10 min; 60%+ less checking time	how-g.r.-little-agency-uses-outmarket-ai-to-streamline-policy-checking-empower-agents-and-drive-revenue
+Stable Rock	independent	NA	NA	NA	NA	NA	NA	NA	NA	caught $670,000 -> $65,000 coverage drop	comparison charts in 15-30 s; 2x accounts = ~5% more work	how-stable-rock-insurance-services-uses-outmarket-ai-to-protect-against-e-o-risk-empower-employees-and-scale
+MJ Companies	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	tasks 4-8 h -> 20-30 min	how-the-mj-companies-uses-outmarket-ai-to-elevate-client-value-leverage-institutional-knowledge-and-streamline-workflows
+Swingle Collins	Top 100	NA	NA	NA	NA	AI committee evaluation (2024)	NA	NA	NA	NA	NA	how-swingle-collins-associates-uses-outmarket-ai-to-amplify-their-relationships-first-approach-and-win-new-clients

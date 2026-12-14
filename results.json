@@ -1,0 +1,63 @@
+{
+ "stories": 9,
+ "units_reported": {
+  "hours per week": 1,
+  "adoption %": 1,
+  "error or quality": 2,
+  "time per task": 7,
+  "rollout path": 7
+ },
+ "lite_price_per_seat_year": 1000,
+ "enterprise_min_seats": 5,
+ "cia_table": [
+  {
+   "workflow": "New business benchmarks",
+   "per_week": 10,
+   "hrs_each": 9.5,
+   "weekly": 95
+  },
+  {
+   "workflow": "Client stewardships",
+   "per_week": 5,
+   "hrs_each": 2.0,
+   "weekly": 10
+  },
+  {
+   "workflow": "Quote reviews",
+   "per_week": 100,
+   "hrs_each": 1.5,
+   "weekly": 150
+  },
+  {
+   "workflow": "Policy reviews",
+   "per_week": 25,
+   "hrs_each": 3.0,
+   "weekly": 75
+  }
+ ],
+ "cia_weekly_hours": 330,
+ "cia_hours_per_seat_week": [
+  4.4,
+  4.71
+ ],
+ "cia_value_per_seat_year_usd_at_50": [
+  11440,
+  12257
+ ],
+ "value_to_lite_price_multiple": [
+  11.4,
+  12.3
+ ],
+ "pilot_weeks": {
+  "JKJ": 26,
+  "Virtus": 6
+ },
+ "pilot_weeks_spread": 20,
+ "cia_size_account_arr_at_lite_floor": 70000,
+ "revenue_pulled_forward_per_account_floor": 26923,
+ "company_public": {
+  "agencies": "300+",
+  "users": "10,000+",
+  "top100_share": "more than a quarter (Series B post); 30% (customers page)"
+ }
+}
