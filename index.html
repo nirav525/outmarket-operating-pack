@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seat value and pilot speed calculator</title>
+<style>
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #111; margin: 0; background: #f7f6f3; }
+  header { background: #191919; color: #fff; padding: 28px 32px; }
+  header h1 { margin: 0 0 6px; font-size: 24px; } header h1 em { font-style: normal; color: #FF5722; }
+  header p { margin: 0; color: #cfcfcf; font-size: 14px; max-width: 760px; line-height: 1.4; }
+  main { max-width: 900px; margin: 24px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  section { background: #fff; border-radius: 12px; padding: 18px 20px; }
+  h2 { font-size: 15px; margin: 0 0 12px; }
+  label { display: block; font-size: 13px; margin: 10px 0 4px; color: #444; }
+  input[type=range] { width: 100%; accent-color: #FF5722; }
+  .v { float: right; font-weight: 700; color: #111; }
+  .out { font-size: 30px; font-weight: 700; color: #D8431A; margin: 2px 0 0; }
+  .lab { font-size: 12px; color: #717171; margin-bottom: 12px; }
+  .note { grid-column: 1 / -1; font-size: 12px; color: #717171; line-height: 1.45; }
+  a { color: #D8431A; }
+  @media (max-width: 700px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Seat value and <em>pilot speed</em></h1>
+  <p>A small calculator behind the one-page brief. Defaults come from Outmarket's public CIA story and pricing page. Move the sliders to try another account.</p>
+</header>
+<main>
+  <section>
+    <h2>Inputs</h2>
+    <label>Hours returned per seat per week <span class="v" id="hv"></span></label><input id="h" type="range" min="0.5" max="10" step="0.1" value="4.4">
+    <label>Loaded cost of an hour ($) <span class="v" id="rv"></span></label><input id="r" type="range" min="25" max="100" step="1" value="50">
+    <label>Price per seat per year ($) <span class="v" id="pv"></span></label><input id="p" type="range" min="500" max="5000" step="50" value="1000">
+    <label>Seats at the account <span class="v" id="sv"></span></label><input id="s" type="range" min="5" max="400" step="1" value="70">
+    <label>Pilot weeks today <span class="v" id="av"></span></label><input id="a" type="range" min="2" max="40" step="1" value="26">
+    <label>Pilot weeks with a 6-week scorecard <span class="v" id="bv"></span></label><input id="b" type="range" min="2" max="40" step="1" value="6">
+  </section>
+  <section>
+    <h2>Outputs</h2>
+    <div class="out" id="o1"></div><div class="lab">value per seat per year (hours × rate × 52)</div>
+    <div class="out" id="o2"></div><div class="lab">value-to-price multiple</div>
+    <div class="out" id="o3"></div><div class="lab">account revenue per year (seats × price)</div>
+    <div class="out" id="o4"></div><div class="lab">revenue pulled forward by the shorter pilot</div>
+  </section>
+  <p class="note">Defaults: CIA reports 330 hours a week across 70–75 seats (4.4–4.7 per seat) and uses $50 an hour; Lite is $1,000 per seat per year; JKJ piloted for six months, Virtus for six weeks. Enterprise pricing is not public, so price is a slider. Customer figures are their own estimates as Outmarket published them. Method, data and code: <a href="https://github.com/nirav525/outmarket-operating-pack">github.com/nirav525/outmarket-operating-pack</a>. Not affiliated with Outmarket.</p>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const usd = n => "$" + Math.round(n).toLocaleString("en-US");
+function run() {
+  const h = +$("h").value, r = +$("r").value, p = +$("p").value, s = +$("s").value, a = +$("a").value, b = +$("b").value;
+  $("hv").textContent = h.toFixed(1); $("rv").textContent = usd(r); $("pv").textContent = usd(p);
+  $("sv").textContent = s; $("av").textContent = a; $("bv").textContent = b;
+  const v = h * r * 52;
+  $("o1").textContent = usd(v); $("o2").textContent = (v / p).toFixed(1) + "x";
+  $("o3").textContent = usd(s * p); $("o4").textContent = usd(s * p * Math.max(a - b, 0) / 52);
+}
+document.querySelectorAll("input").forEach(i => i.addEventListener("input", run)); run();
+</script>
+</body>
+</html>

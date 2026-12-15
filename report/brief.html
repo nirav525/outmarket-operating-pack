@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Outmarket: three numbers that add up</title>
+<style>
+  @page { size: Letter; margin: 0; }
+  :root { --black:#191919; --ink:#111; --gray:#717171; --line:#e6e6e6; --soft:#f7f6f3; --green:#FF5722; --greenDark:#D8431A; --red:#402458; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); width: 8.5in; height: 11in; }
+  .top { background: var(--black); color: #fff; padding: 0.45in 0.55in 0.34in; }
+  .kicker { font-size: 8.5pt; letter-spacing: 1.4px; text-transform: uppercase; color: #a9a9a9; margin-bottom: 12pt; }
+  h1 { font-size: 26pt; line-height: 1.05; margin: 0 0 10pt; font-weight: 700; letter-spacing: -0.6px; }
+  h1 em { font-style: normal; color: var(--green); }
+  .sub { font-size: 11pt; color: #d6d6d6; margin: 0 0 14pt; max-width: 6.4in; line-height: 1.35; }
+  .stats { display: flex; gap: 14pt; }
+  .stat { flex: 1; border-top: 2px solid var(--green); padding-top: 8pt; }
+  .stat .num { font-size: 22pt; font-weight: 700; line-height: 1; color: #fff; }
+  .stat .lab { font-size: 8.8pt; color: #bdbdbd; margin-top: 5pt; line-height: 1.3; }
+  .body { padding: 0.24in 0.55in 0; }
+  h2 { font-size: 12pt; margin: 0 0 6pt; letter-spacing: -0.2px; }
+  .match { width: 100%; border-collapse: collapse; margin-bottom: 11pt; }
+  .match td { padding: 4pt 6pt; border-bottom: 1px solid var(--line); vertical-align: middle; font-size: 9pt; }
+  .match td.ask { width: 55%; }
+  .match td.ask small { display: block; color: var(--gray); font-size: 7.8pt; margin-top: 2pt; }
+  .match td.arrow { width: 4%; color: #bbb; text-align: center; }
+  .match td.has { width: 41%; }
+  .ok, .no { display: inline-block; width: 15pt; height: 15pt; border-radius: 50%; color: #fff; font-size: 9pt; font-weight: 700; text-align: center; line-height: 15pt; margin-right: 6pt; vertical-align: middle; }
+  .ok { background: var(--green); }
+  .no { background: var(--red); }
+  .kpi { width: 100%; border-collapse: collapse; margin-bottom: 11pt; font-size: 8.7pt; }
+  .kpi th { text-align: left; font-size: 8pt; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gray); border-bottom: 2px solid var(--ink); padding: 4pt 6pt; }
+  .kpi td { padding: 3.5pt 6pt; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .kpi td b { color: var(--greenDark); }
+  .moves { display: flex; gap: 12pt; margin-bottom: 10pt; }
+  .move { flex: 1; background: var(--soft); border-radius: 10px; padding: 8pt 11pt; }
+  .move .n { font-size: 19pt; font-weight: 700; color: var(--greenDark); line-height: 1; margin-bottom: 5pt; }
+  .move b { display: block; font-size: 10.2pt; margin-bottom: 4pt; }
+  .move p { margin: 0; font-size: 8.8pt; color: #333; line-height: 1.35; }
+  .foot { border-top: 1px solid var(--line); padding-top: 7pt; font-size: 7.6pt; color: var(--gray); line-height: 1.4; }
+  .foot b { color: var(--ink); }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="kicker">Nirav Sampat · December 2026</div>
+    <h1>Nine customer stories, five units.<br>Three numbers that <em>add up.</em></h1>
+    <p class="sub">I read every public Outmarket customer story and the pricing page. Each story proves value in its own unit, so none of it rolls up into one board number yet.</p>
+    <div class="stats">
+      <div class="stat"><div class="num">4.4–4.7 h</div><div class="lab">returned per seat per week at CIA, the one story with a full hours table</div></div>
+      <div class="stat"><div class="num">11–12x</div><div class="lab">value per seat vs the $1,000 Lite list price, at CIA's own $50 an hour</div></div>
+      <div class="stat"><div class="num">$26.9K</div><div class="lab">revenue pulled forward per 70-seat account when a 26-week pilot runs in 6 (Lite floor)</div></div>
+    </div>
+  </div>
+  <div class="body">
+    <h2>Every story measures value differently</h2>
+    <table class="match">
+      <tr><td class="ask">"It pays for itself in terms of not having to hire additional service staff."<small>CIA · hours saved per week, by workflow</small></td><td class="arrow">→</td><td class="has"><span class="ok">✓</span>Hours: can roll up across accounts</td></tr>
+      <tr><td class="ask">"Within the first month of usage, HIG saw an impressive 85% adoption rate."<small>Houchens · adoption %</small></td><td class="arrow">→</td><td class="has"><span class="ok">✓</span>Active seats: can roll up</td></tr>
+      <tr><td class="ask">"I double the number of accounts I have. I'm not doubling the workload."<small>Stable Rock · workload per account</small></td><td class="arrow">→</td><td class="has"><span class="no">✗</span>No hours or seats: can't be added</td></tr>
+      <tr><td class="ask">"six-month pilot of Outmarket with a focused group of 10 employees" vs "six-week beta test with 12 employees"<small>JKJ vs Virtus · pilot length</small></td><td class="arrow">→</td><td class="has"><span class="no">✗</span>Pilot time not tracked the same way</td></tr>
+    </table>
+    <h2>The scorecard: three numbers, one rhythm</h2>
+    <table class="kpi">
+      <tr><th>Number</th><th>Weekly (CSM, per account)</th><th>Monthly (leadership)</th><th>Quarterly (board)</th></tr>
+      <tr><td><b>Hours returned per seat per week</b></td><td>Task counts × minutes saved, like CIA's table</td><td>Median and spread by agency size</td><td>Value per seat vs price</td></tr>
+      <tr><td><b>Pilot-to-rollout weeks</b></td><td>Pilots open, week number, go/no-go date</td><td>Median weeks, conversion rate</td><td>Trend vs last quarter</td></tr>
+      <tr><td><b>Seats per agency</b></td><td>Active seats vs licensed</td><td>Lite to Enterprise upgrades</td><td>Net seat growth, top-100 share</td></tr>
+    </table>
+    <h2>Three moves</h2>
+    <div class="moves">
+      <div class="move"><div class="n">1</div><b>One value unit</b><p>Ask every account for CIA-style task counts at kickoff and day 45. Every case study, renewal and board slide then speaks hours per seat.</p></div>
+      <div class="move"><div class="n">2</div><b>A 6-week pilot by default</b><p>Same 3 numbers, a go/no-go at week 6. Virtus rolled out after 6 weeks; JKJ's pilot ran 26.</p></div>
+      <div class="move"><div class="n">3</div><b>Test it on 5 accounts</b><p>Next 5 Enterprise pilots. Bar: median rollout under 8 weeks and 4+ hours per seat per week.</p></div>
+    </div>
+    <div class="foot">
+      <b>Sizing:</b> 330 hours a week ÷ 70–75 seats (CIA story) × 52 weeks × $50 an hour (CIA's rate) = $11,440–$12,257 per seat a year, vs $1,000 per seat a year Lite (pricing page). Pull-forward: 70 seats × $1,000 × 20 of 52 weeks = about $26,900 per account. Enterprise pricing is not public, so this is a floor.
+      <b>Method:</b> 9 customer stories and the pricing page from outmarket.ai, read December 2026 and tagged by one reader, with Claude as a tool. Figures are the customers' own estimates as Outmarket published them; only 2 stories state a pilot length.
+      <b>Data and code:</b> github.com/nirav525/outmarket-operating-pack
+    </div>
+  </div>
+</body>
+</html>
